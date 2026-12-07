@@ -1,0 +1,16 @@
+Listagem de caminhos de pasta
+O número de série do volume é 14D9-7FC7
+C:.
+|   arvore.txt
+|   
+\---SistemaSolicitacoes
+    +---docs
+    \---src
+        \---main
+            \---java
+                \---br
+                    \---senai
+                        \---solicitacoes
+                            +---app
+                            +---model
+                            \---service
